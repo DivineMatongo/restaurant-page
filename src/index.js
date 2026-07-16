@@ -1,14 +1,16 @@
 import "./styles.css";
-import createHome from "./homepage.js";
+import loadHomepage from "./homepage.js";
 
 const content = document.querySelector("#content");
 const navBar = document.querySelector("header > nav");
 
 document.querySelector("nav").addEventListener("click",
     (e) => {
-        if (e.target.textContent === "Home") {
+        if (e.target.classList.contains("active-tab")) {
+            return;
+        } else if (e.target.textContent === "Home") {
             clearActiveTab();
-            createHome();
+            loadHomepage();
         } else {
             return;
         }
@@ -23,4 +25,4 @@ function clearActiveTab() {
     });
 }
 
-createHome();
+loadHomepage();
