@@ -1,0 +1,26 @@
+header {
+    display: flex;
+    align-items: center;
+    padding: 0px 25px;
+    cursor: default;
+}
+
+header > h1 {
+    flex: auto;
+}
+
+nav > button {
+    border: none;
+    background: none;
+    margin: 0px 5px;
+    cursor: pointer;
+    height: 1.5lh;
+}
+
+nav > button:hover:not(.active-tab) {
+    color: rosybrown;
+}
+
+.active-tab {
+    border-bottom: 2px solid rosybrown;
+}
