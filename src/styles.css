@@ -1,3 +1,12 @@
+:root {
+    --light-brown: rgb(186, 125, 71);
+}
+
+* {
+    margin: 0px;
+    font-family: 'Roboto', system-ui;
+}
+
 header {
     display: flex;
     align-items: center;
@@ -12,15 +21,59 @@ header > h1 {
 nav > button {
     border: none;
     background: none;
-    margin: 0px 5px;
+    margin: 20px 5px;
     cursor: pointer;
     height: 1.5lh;
 }
 
 nav > button:hover:not(.active-tab) {
-    color: rosybrown;
+    color: var(--light-brown);
 }
 
 .active-tab {
-    border-bottom: 2px solid rosybrown;
+    border-bottom: 2px solid var(--light-brown);
+    cursor: default;
+}
+
+.hero {
+    height: 300px;
+    display: grid;
+    place-items: center;
+    place-content: center;
+    gap: 5px;
+    background-image: url("./images/restaurant-background.png");
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: darken;
+    background-size: cover;
+}
+
+.hero-text {
+    color: rgb(226, 226, 226);
+}
+
+.hero-button {
+    background: none;
+    border-style: none;
+    color: rgb(233 199 169);
+    border: solid 1px rgb(233 199 169);
+    border-radius: 5px;
+    padding: 7px;
+    margin-top: 15px;
+}
+
+.hero-button:hover {
+    background-color: rgb(233, 199, 169, 0.1);
+    cursor: pointer;
+}
+
+h2 {
+    font-weight: 400;
+}
+
+h3 {
+    font-weight: 400;
+}
+
+p {
+    font-size: small;
 }

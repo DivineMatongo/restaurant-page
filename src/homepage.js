@@ -1,3 +1,4 @@
+import heroImage from "./images/restaurant-background.png"
 import croissantImage from "./images/croissant.svg";
 import friedLiverImage from "./images/fried-liver.svg";
 import ruyLatteImage from "./images/ruy-latte.svg";
@@ -55,6 +56,7 @@ function addHero(container) {
 
     const viewMenu = document.createElement("button");
     viewMenu.textContent = "VIEW MENU";
+    viewMenu.classList.add("hero-button")
     hero.appendChild(viewMenu);
 
     container.appendChild(hero);
