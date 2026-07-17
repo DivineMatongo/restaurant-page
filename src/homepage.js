@@ -36,7 +36,6 @@ export default function createHome() {
     const container = document.querySelector("#content");
     addHero(container);
     addFeaturedItems(container);
-    addFooter(container);
 }
 
 function addHero(container) {
@@ -119,20 +118,10 @@ function addFooter(container) {
     addressH3.classList.add(FOOTER_TEXT);
     footer.appendChild(addressH3);
 
-    const addressP = document.createElement("p");
-    addressP.textContent = "D4 Checkmate Lane, Jobava, London";
-    addressP.classList.add(FOOTER_TEXT);
-    footer.appendChild(addressP);
-
     const hoursH3 = document.createElement("h3");
     hoursH3.textContent = "Open Hours";
     hoursH3.classList.add(FOOTER_TEXT);
     footer.appendChild(hoursH3);
-
-    const hoursP = document.createElement("p");
-    hoursP.textContent = "8:00 AM - 10:00 PM";
-    hoursP.classList.add(FOOTER_TEXT);
-    footer.appendChild(hoursP);
 
     const contactIcons = document.createElement("div");
 
@@ -153,5 +142,16 @@ function addFooter(container) {
 
     contactIcons.append(gmail, git, linkedIn);
     footer.appendChild(contactIcons);
+
+    const addressP = document.createElement("p");
+    addressP.textContent = "D4 Checkmate Lane, Jobava, London";
+    addressP.classList.add(FOOTER_TEXT);
+    footer.appendChild(addressP);
+
+    const hoursP = document.createElement("p");
+    hoursP.textContent = "8:00 AM - 10:00 PM";
+    hoursP.classList.add(FOOTER_TEXT);
+    footer.appendChild(hoursP);
+
     container.appendChild(footer);
 }

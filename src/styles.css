@@ -145,6 +145,15 @@ p.about-us > span {
     font-size: large;
 }
 
+.footer {
+    color: white;
+    background-color: #2c2c2c;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    padding: 20px 40px;
+}
+
 h2 {
     font-weight: 400;
 }
