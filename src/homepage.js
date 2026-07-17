@@ -36,7 +36,6 @@ export default function createHome() {
     const container = document.querySelector("#content");
     addHero(container);
     addFeaturedItems(container);
-    addAboutUs(container);
     addFooter(container);
 }
 
@@ -93,27 +92,22 @@ function addFeaturedItems(container) {
 
         featuredItemsContainer.appendChild(menuItem);
     });
-    container.appendChild(featuredItemsContainer);
-}
 
-function addAboutUs(container) {
-    const aboutContainer = document.createElement("div");
-    aboutContainer.classList.add("about-us");
-    
     const aboutText = document.createElement("p");
-    aboutText.textContent =
-        "Best coffee spot in the city. " +
+    aboutText.classList.add("about-us")
+    aboutText.innerHTML =
+        "<span>ABOUT US</span><br><br>" +
         "Whether you are looking for delictable pastries," +
         " scrumptous sandwiches, or a nice, relaxing game of chess," +
         " Chess Cafe beckons!"
     ;
-    aboutContainer.appendChild(aboutText);
+    featuredItemsContainer.appendChild(aboutText);
 
     const image = document.createElement("img");
     image.src = aboutImage;
-    aboutContainer.appendChild(image);
+    featuredItemsContainer.appendChild(image);
 
-    container.appendChild(aboutContainer);
+    container.appendChild(featuredItemsContainer);
 }
 
 function addFooter(container) {
