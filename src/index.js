@@ -24,18 +24,18 @@ const tabButtons = {
     }
 }
 
-document.querySelector("nav").addEventListener("click",
-    (e) => {
-        if (e.target.classList.contains("active-tab")) {
-            return;
-        } else {
-            const clickedText = e.target.textContent.toLowerCase();
-            if (clickedText in tabButtons) {
-                changeTab(clickedText);
-            }
+document.addEventListener("click", (e) => {
+    if (e.target.classList.contains("active-tab")) {
+        return;
+    } else if (e.target.classList.contains("hero-button")) {
+        tabButtons.menu.button.click();
+    } else {
+        const clickedText = e.target.textContent.toLowerCase();
+        if (clickedText in tabButtons) {
+            changeTab(clickedText);
         }
     }
-);
+});
 
 function markActiveTab(tab) {
     Array.from(navBar.children).forEach((button) => {
