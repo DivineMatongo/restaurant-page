@@ -2,7 +2,7 @@ import heroImage from "./images/restaurant-background.png"
 import croissantImage from "./images/croissant.svg";
 import friedLiverImage from "./images/fried-liver.svg";
 import ruyLatteImage from "./images/ruy-latte.svg";
-import aboutImage from "./images/about.svg";
+import aboutImage from "./images/about.png";
 import gitIcon from "./images/git-icon.svg";
 import gmailIcon from "./images/gmail-icon.svg";
 import linkedInIcon from "./images/linked-in-icon.svg";
@@ -103,6 +103,7 @@ function addFeaturedItems(container) {
     featuredItemsContainer.appendChild(aboutText);
 
     const image = document.createElement("img");
+    image.classList.add("about-image");
     image.src = aboutImage;
     featuredItemsContainer.appendChild(image);
 
