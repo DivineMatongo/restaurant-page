@@ -1,25 +1,60 @@
 import bannerImage from "./images/full-menu/top-banner.png";
 import croissants from "./images/full-menu/croissants.jpeg";
+import friedLiver from "./images/full-menu/fried-liver-sandwich.jpeg"
+import ruyLatte from "./images/full-menu/ruy-latte.jpg";
+import stockfish from "./images/full-menu/stockfish.jpg";
+import carrotKann from "./images/full-menu/carrot-kann.jpg";
+import endgame from "./images/full-menu/cappablanca.jpg";
 
 const menuItems = [
     {
         image: croissants,
-        name: "En Croissants",
-        desc: "Golden croissants with a delectable crunchy curst and a warm, delicate center",
+        name: "EN CROISSANTS",
+        desc: "Flaky, golden, and layered to perfection. " +
+                "Make these buttery croissants your opening move to " +
+                "guarantee a delicious checkmate to your cravings.",
         price: "$4.50",
     },
     {
-        image: croissants,
-        name: "En Croissants",
-        desc: "Golden croissants with a delectable crunchy curst and a warm, delicate center",
-        price: "$4.50",
+        image: friedLiver,
+        name: "FRIED LIVER SANDWICH",
+        desc: "A bold gambit for the culinary grandmaster. " +
+                "This rich, perfectly fried liver sandwich is a strategic " +
+                "masterpiece of savory flavor that captures your appetite.",
+        price: "$11.99",
     },
     {
-        image: croissants,
-        name: "En Croissants",
-        desc: "Golden croissants with a delectable crunchy curst and a warm, delicate center",
-        price: "$4.50",
+        image: ruyLatte,
+        name: "RUY LATTE",
+        desc: "Inspired by the classic chess opening, our Ruy Latte blends " +
+                "bold espresso and velvety steamed milk. The ultimate " +
+                "strategic start for any grandmaster's morning.",
+        price: "$3.50",
     },
+    { 
+        image: stockfish,
+        name: "STOCKFISH AND CHIPS",
+        desc: "An unbeatable engine of flavor. This crispy, golden-battered " +
+                "fish with perfectly seasoned chips on the side is a deeply " +
+                "calculated masterpiece that will leave your tastebuds in zugswang!",
+        price: "$19.99",
+    },
+    {
+        image: carrotKann,
+        name: "CARROT-KANN CAKE",
+        desc: "The ultimate defense against any sweet tooth. This solid " +
+                "carrot cake features rich cream cheese frosting, making it " +
+                "an unbreakable refutation to that clawing hunger.",
+        price: "$12.00",
+    },
+    {
+        image: endgame,
+        name: "ENDGAME DESSERT",
+        desc: "Comfortably cap off a perfect meal like Cappabalanca with the " +
+                "Endgame Delight, a lush bowl of caramel, bananas, and " +
+                "velvety cream.",
+        price: "$24.99",
+    }
 ];
 
 export default function createMenu() {
