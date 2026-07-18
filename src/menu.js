@@ -1,3 +1,4 @@
+import bannerImage from "./images/full-menu/top-banner.png";
 import croissants from "./images/full-menu/croissants.jpeg";
 
 const menuItems = [
@@ -23,7 +24,18 @@ const menuItems = [
 
 export default function createMenu() {
         const container = document.querySelector("#content");
+        addBanner(container);
         addItems(container);
+}
+
+function addBanner(container) {
+    const banner = document.createElement("div");
+    banner.classList.add("menu-banner");
+
+    const image = document.createElement("img");
+    image.src = bannerImage;
+    banner.appendChild(image);
+    container.appendChild(banner);
 }
 
 function addItems(container) {
@@ -36,15 +48,20 @@ function addItems(container) {
         itemImage.src = item.image;
         itemDiv.appendChild(itemImage);
 
-        const description = document.createElement("p");
-        description.classList.add("menu-item-desc");
-        description.textContent = item.desc;
-        itemDiv.appendChild(description);
+        const itemName = document.createElement("h3");
+        itemName.classList.add("menu-item-name");
+        itemName.textContent = item.name;
+        itemDiv.appendChild(itemName);
 
         const price = document.createElement("p");
         price.classList.add("menu-item-price");
         price.textContent = item.price;
         itemDiv.appendChild(price);
+
+        const description = document.createElement("p");
+        description.classList.add("menu-item-desc");
+        description.textContent = item.desc;
+        itemDiv.appendChild(description);
 
         container.appendChild(itemDiv);
     });
