@@ -13,14 +13,6 @@ const tabButtons = {
     menu: {
         button: document.querySelector(".menu-tab"),
         loader: loadMenu
-    },
-    about: {
-        button: document.querySelector(".about-tab"),
-        loader: ""
-    },
-    contact: {
-        button: document.querySelector(".contact-tab"),
-        loader: ""
     }
 }
 

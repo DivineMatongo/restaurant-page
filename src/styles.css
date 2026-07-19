@@ -19,19 +19,28 @@ body {
     font-family: 'Roboto', system-ui;
 }
 
-header {
-    display: flex;
-    align-items: center;
-    padding: 0px 25px;
-    cursor: default;
+.header-wrapper {
     background-color: white;
     position: sticky;
     top: 0px;
     box-shadow: 1px 1px 5px #434343;
 }
 
-header > h1 {
+header {
+    width: stretch;
+    padding-right: calc(50% - 384px);
+    padding-left: calc(50% - 450px);
+    justify-self: start;
+    display: flex;
+    align-items: center;
+    cursor: default;
+    background-color: white;
+}
+
+header h1 {
     flex: auto;
+    padding: 10px;
+    color: var(--dark-brown);
 }
 
 nav > button {
