@@ -7,10 +7,12 @@ import gitIcon from "./images/git-icon.svg";
 import gmailIcon from "./images/gmail-icon.svg";
 import linkedInIcon from "./images/linked-in-icon.svg";
 
+// Important classes for applying CSS rules
 const HERO_TEXT = "hero-text";
 const MENU_ITEM = "featured-menu-item";
 const FOOTER_TEXT = "footer-text";
 
+// Menu items to be shown on homepage
 const featuredMenuItems = [
     {
         image: croissantImage,
@@ -38,6 +40,10 @@ export default function createHome() {
     addFeaturedItems(container);
 }
 
+/**
+ * Adds a hero section to the bottom of a provided node
+ * @param {HTMLElement} container Node to append a hero section to
+ */
 function addHero(container) {
     const hero = document.createElement("div");
     hero.classList.add("hero");
@@ -60,6 +66,10 @@ function addHero(container) {
     container.appendChild(hero);
 }
 
+/**
+ * Appends a Featured Items section to the bottom of a node
+ * @param {HTMLElement} container Element to append Featured Items section to
+ */
 function addFeaturedItems(container) {
     const featuredItemsContainer = document.createElement("div");
     featuredItemsContainer.classList.add("featured-items");
@@ -68,6 +78,7 @@ function addFeaturedItems(container) {
     featuredHeading.textContent = "FEATURED ITEMS";
     featuredItemsContainer.appendChild(featuredHeading);
 
+    // Load menu items from array and display in the Featured section
     featuredMenuItems.forEach((item) => {
         const menuItem = document.createElement("div");
         menuItem.classList.add(MENU_ITEM);
@@ -108,51 +119,4 @@ function addFeaturedItems(container) {
     featuredItemsContainer.appendChild(image);
 
     container.appendChild(featuredItemsContainer);
-}
-
-function addFooter(container) {
-    const footer = document.createElement("div");
-    footer.classList.add("footer");
-
-    const addressH3 = document.createElement("h3");
-    addressH3.textContent = "Address";
-    addressH3.classList.add(FOOTER_TEXT);
-    footer.appendChild(addressH3);
-
-    const hoursH3 = document.createElement("h3");
-    hoursH3.textContent = "Open Hours";
-    hoursH3.classList.add(FOOTER_TEXT);
-    footer.appendChild(hoursH3);
-
-    const contactIcons = document.createElement("div");
-
-    const git = document.createElement("a");
-    git.href = "https://github.com/DivineMatongo";
-    git.style.backgroundImage = `url(${gitIcon})`;
-
-    const gmail = document.createElement("a");
-    gmail.href = "mailto:dstanley3247@gmail.com";
-    gmail.style.backgroundImage = `url(${gmailIcon})`;
-    
-    const linkedIn = document.createElement("a");
-    linkedIn.href = "https://www.linkedin.com/in/divine-matongo-344855311";
-    gmail.style.backgroundImage = `url(${linkedInIcon})`;
-
-    git.target = gmail.target = linkedIn.target = "_blank";
-    git.rel = gmail.rel = linkedIn.rel = "noreferrer";
-
-    contactIcons.append(gmail, git, linkedIn);
-    footer.appendChild(contactIcons);
-
-    const addressP = document.createElement("p");
-    addressP.textContent = "D4 Checkmate Lane, Jobava, London";
-    addressP.classList.add(FOOTER_TEXT);
-    footer.appendChild(addressP);
-
-    const hoursP = document.createElement("p");
-    hoursP.textContent = "8:00 AM - 10:00 PM";
-    hoursP.classList.add(FOOTER_TEXT);
-    footer.appendChild(hoursP);
-
-    container.appendChild(footer);
 }
