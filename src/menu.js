@@ -63,6 +63,10 @@ export default function createMenu() {
         addItems(container);
 }
 
+/**
+ * Appends a banner image to an element
+ * @param {HTMLElement} container Display area to append Banner to  
+ */
 function addBanner(container) {
     const banner = document.createElement("div");
     banner.classList.add("menu-banner");
@@ -70,9 +74,14 @@ function addBanner(container) {
     const image = document.createElement("img");
     image.src = bannerImage;
     banner.appendChild(image);
+
     container.appendChild(banner);
 }
 
+/**
+ * Goes through menuItems array and adds menu items to a provided display element
+ * @param {HTMLElement} container Element to add menu items to
+ */
 function addItems(container) {
     menuItems.forEach((item) => {
         const itemDiv = document.createElement("div");
